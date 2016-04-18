@@ -21,11 +21,11 @@ OR<br>
 ### Windows 7 Default<br>
 **transgui.exe simply doesn't start**<br>
   create directory<br>
-c:\Users\-=:WHATEVER-YOUR-USERNAME-IS:=-\AppData\Local\Transmission Remote GUI\<br>
+"c:\Users\-=:WHATEVER-YOUR-USERNAME-IS:=-\AppData\Local\Transmission Remote GUI\"<br>
 
 **Country flags don't show**<br>
   Create a directory named "flags"<br>
-c:\Users\-=:WHATEVER-YOUR-USERNAME-IS:=-\AppData\Local\Transmission Remote GUI\flags\<br>
+"c:\Users\-=:WHATEVER-YOUR-USERNAME-IS:=-\AppData\Local\Transmission Remote GUI\flags\"<br>
 
 
 ***
