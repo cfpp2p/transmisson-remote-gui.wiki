@@ -1,4 +1,9 @@
-[Build Transmission Remote GUI](http://sourceforge.net/p/transgui/code/975/tree/wiki/Building.wiki) from the source. To compile the remote GUI you will need to download lazarus-0.9.30-fpc-2.4.2 from the **OLD** releases for your particular platform. _Example_: [Lazarus Linux i386 DEB / Old releases / Lazarus 0.9.30](http://sourceforge.net/projects/lazarus/files/Lazarus%20Linux%20i386%20DEB/Old%20releases/Lazarus%200.9.30/).
+[Building Transmission Remote GUI for cfpp2p's transmission daemon](http://sourceforge.net/p/transgui/code/975/tree/wiki/Building.wiki) from the source. To compile the remote GUI you will need to download lazarus-0.9.30-fpc-2.4.2 from the **OLD** releases for your particular platform.
+
+#####Examples##
+* [Lazarus Linux i386 DEB / Old releases / Lazarus 0.9.30](http://sourceforge.net/projects/lazarus/files/Lazarus%20Linux%20i386%20DEB/Old%20releases/Lazarus%200.9.30/).
+* [Lazarus Windows 32 bits / Old releases / Lazarus 0.9.30](https://sourceforge.net/projects/lazarus/files/Lazarus%20Windows%2032%20bits/Old%20releases/Lazarus%200.9.30/).
+* [Lazarus Mac OS X i386 / Old releases / Lazarus 0.9.30](http://sourceforge.net/projects/lazarus/files/Lazarus%20Mac%20OS%20X%20i386/Old%20releases/Lazarus%200.9.30/).
 
 Make sure you have working [http://lazarus.freepascal.org Lazarus] and [http://www.freepascal.org Free Pascal] compiler installed. 
 
